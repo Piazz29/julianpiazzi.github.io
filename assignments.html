@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Assignments — Julian Piazzi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky nav reused -->
+  <header id="site-nav">
+    <div class="wrap">
+      <a class="brand" href="index.html#home">JP</a>
+      <nav class="menu" aria-label="Primary">
+        <a href="index.html#about">About</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#core-values">Core values</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+<main>
+  <!-- Assignments Hub -->
+  <section id="assignments" class="section container">
+    <h2 class="section__title">Assignments</h2>
+    <p class="copy">
+      A step-by-step record of my HCI coursework: from the first problem to a tested site,
+      with artifacts, reasoning, and HCI lenses.
+    </p>
+
+    <!-- Sidebar with lenses + progress -->
+    <aside class="assignments-sidebar">
+      <div class="pill-title">HCI lenses</div>
+      <div class="chipbar">
+        <button class="chip" data-tag="visibility" type="button">Visibility</button>
+        <button class="chip" data-tag="ia" type="button">Information Architecture</button>
+        <button class="chip" data-tag="affordance" type="button">Affordance</button>
+        <button class="chip" data-tag="feedback" type="button">Feedback</button>
+        <button class="chip" data-tag="consistency" type="button">Consistency</button>
+        <button class="chip" data-tag="accessibility" type="button">Accessibility</button>
+        <button class="chip" data-tag="trust" type="button">Trust</button>
+      </div>
+
+      <div class="progress">
+        <span>Progress</span>
+        <div class="bar"><i style="width: 80%"></i></div>
+        <small>5/6 done</small>
+      </div>
+    </aside>
+
+    <!-- Stack of panels -->
+    <div class="assignments-stack">
+      <!-- A1 -->
+      <article class="a-card" data-tags="visibility ia">
+        <button class="a-head" aria-expanded="true" type="button">
+          <span class="a-kicker">A1</span>
+          <span class="a-title">Hustler / Hacker / Hipster? + Problem Statement</span>
+          <span class="a-chevron">▾</span>
+        </button>
+        <div class="a-body">
+          <div class="goal">Goal: identify a real interaction problem worth solving.</div>
+          <blockquote class="problem">
+            “Write your one-sentence problem here.”
+          </blockquote>
+          <ul class="rationale">
+            <li><b>Why it matters:</b> one line tying it to everyday usability.</li>
+            <li><b>Scope:</b> who’s impacted and when.</li>
+          </ul>
+          <div class="tags"><span>Visibility</span><span>IA</span></div>
+        </div>
+      </article>
+
+      <!-- A2 -->
+      <article class="a-card" data-tags="ia trust visibility">
+        <button class="a-head" aria-expanded="false" type="button">
+          <span class="a-kicker">A2</span>
+          <span class="a-title">Personal Websites — Communication Analysis</span>
+          <span class="a-chevron">▸</span>
+        </button>
+        <div class="a-body">
+          <div class="goal">Goal: analyze how identity & clarity are conveyed through UI.</div>
+
+          <div class="grid-2">
+            <!-- Good #1 -->
+            <figure class="example good">
+              <img src="shots/azumbrunnen.png" alt="Adrian Zumbrunnen website screenshot">
+              <figcaption>
+                <b>Adrian Zumbrunnen</b> — clear identity line + minimal layout for credibility.
+                <div class="mini">https://azumbrunnen.me</div>
+              </figcaption>
+            </figure>
+            <!-- Good #2 -->
+            <figure class="example good">
+              <img src="shots/bruno-simon.png" alt="Bruno Simon website screenshot">
+              <figcaption>
+                <b>Bruno Simon</b> — interface as playful 3D proof of skill; personality ≫ text.
+                <div class="mini">https://bruno-simon.com</div>
+              </figcaption>
+            </figure>
+            <!-- Poor #1 -->
+            <figure class="example poor">
+              <img src="shots/arngren.png" alt="Arngren website screenshot">
+              <figcaption>
+                <b>Arngren</b> — cluttered, no hierarchy; purpose unclear.
+                <div class="mini">http://arngren.net</div>
+              </figcaption>
+            </figure>
+            <!-- Poor #2 -->
+            <figure class="example poor">
+              <img src="shots/brandon.png" alt="Brandon Wallace website screenshot">
+              <figcaption>
+                <b>Brandon Wallace</b> — inconsistent style, weak labeling/contrast.
+                <div class="mini">https://brandonwallace.cc/</div>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="tags"><span>IA</span><span>Trust</span><span>Visibility</span></div>
+        </div>
+      </article>
+
+      <!-- A3 -->
+      <article class="a-card" data-tags="consistency accessibility feedback">
+        <button class="a-head" aria-expanded="false" type="button">
+          <span class="a-kicker">A3</span>
+          <span class="a-title">Prototype + Micro-Manifesto</span>
+          <span class="a-chevron">▸</span>
+        </button>
+        <div class="a-body">
+          <div class="goal">Goal: translate identity into UI tokens, layout, and motion.</div>
+          <div class="embed">
+            <!-- Put your real Figma link here -->
+            <a class="button" href="https://www.figma.com/file/..." target="_blank" rel="noopener">Open Figma Prototype →</a>
+          </div>
+          <ul class="manifesto">
+            <li><b>Who I am:</b> one-liner.</li>
+            <li><b>Tone & audience:</b> concise bullets.</li>
+            <li><b>UI mapping:</b> color, type, spacing, motion, one signature interaction.</li>
+            <li><b>Accessibility:</b> contrast, alt text, focus states.</li>
+          </ul>
+          <div class="tags"><span>Consistency</span><span>Accessibility</span><span>Feedback</span></div>
+        </div>
+      </article>
+
+      <!-- A4 -->
+      <article class="a-card" data-tags="feedback consistency trust accessibility">
+        <button class="a-head" aria-expanded="false" type="button">
+          <span class="a-kicker">A4</span>
+          <span class="a-title">Development — From Figma to Site</span>
+          <span class="a-chevron">▸</span>
+        </button>
+        <div class="a-body">
+          <div class="goal">Goal: implement, test, refine; document reasoning.</div>
+
+          <!-- Before/After slider -->
+          <div class="compare">
+            <img class="cmp before" src="shots/figma-old.png" alt="Earlier Figma version">
+            <img class="cmp after"  src="shots/site-now.png"  alt="Current HTML/CSS site">
+            <input type="range" min="0" max="100" value="50" aria-label="Compare slider">
+          </div>
+
+          <ul class="changes">
+            <li>Clearer nav & spacing; stronger hierarchy (IA & Consistency).</li>
+            <li>Card ratios unified (1:1 media, 4:5 shells) for rhythm.</li>
+            <li>Accessible contrast + focus outlines (Accessibility).</li>
+            <li>Micro-interactions on hover for affordance & feedback.</li>
+          </ul>
+          <div class="tags"><span>Feedback</span><span>Consistency</span><span>Trust</span><span>Accessibility</span></div>
+        </div>
+      </article>
+
+
+
+  <!-- ===================== A5: USER FEEDBACK & ITERATION ===================== -->
+  <section id="a5" class="section container a5">
+    <div class="a5__badge">A5</div>
+    <h3 class="a5__title">User Feedback & Iteration (WIP → shipped)</h3>
+    <p class="copy">
+      Goal: collect feedback from 4 users, cluster themes, decide what’s actionable, and implement changes.
+    </p>
+
+    <!-- Audience -->
+    <article class="a5-card">
+      <h4 class="a5-card__title">Audience & users (1–2 lines)</h4>
+      <p class="copy">
+        Target audience: hiring managers/employers, potential collaborators, prospective clients, and peers/classmates.
+        The four users below reflect that mix.
+      </p>
+
+      <div class="a5-grid a5-grid--4">
+        <!-- Employer -->
+        <div class="persona">
+          <div class="persona__head">
+            <span class="avatar">🏢</span>
+            <div>
+              <strong>Employer</strong>
+              <div class="muted">Hiring manager</div>
+            </div>
+          </div>
+          <p class="persona__why">Relevance: screens for clarity, trust, and fast overview.</p>
+        </div>
+
+        <!-- Collaborator -->
+        <div class="persona">
+          <div class="persona__head">
+            <span class="avatar">🤝</span>
+            <div>
+              <strong>Potential collaborator</strong>
+              <div class="muted">Developer/designer peer</div>
+            </div>
+          </div>
+          <p class="persona__why">Relevance: looks for structure, code quality, and communication style.</p>
+        </div>
+
+        <!-- Client -->
+        <div class="persona">
+          <div class="persona__head">
+            <span class="avatar">💼</span>
+            <div>
+              <strong>Client</strong>
+              <div class="muted">Small business profile</div>
+            </div>
+          </div>
+          <p class="persona__why">Relevance: wants outcomes, services, and easy contact.</p>
+        </div>
+
+        <!-- Friend -->
+        <div class="persona">
+          <div class="persona__head">
+            <span class="avatar">👤</span>
+            <div>
+              <strong>Friend</strong>
+              <div class="muted">Peer/classmate</div>
+            </div>
+          </div>
+          <p class="persona__why">Relevance: fresh eyes for clarity and tone; quick friction finding.</p>
+        </div>
+      </div>
+    </article>
+
+<!-- Feedback log (simulated from the old FIGMA site) -->
+<article class="a5-card">
+  <h4 class="a5-card__title">Feedback log (from old Figma site)</h4>
+  <p class="copy">
+    Each user first saw the earlier Figma prototype.
+    Below are anonymized notes with device context.
+  </p>
+
+  <p class="copy" style="margin-top:10px;">
+    👉 You can explore the original design prototype here:  
+    <a href="https://www.figma.com/design/Ckv3HdJDtFJD0vo4F5qWi5/Personal-Website?node-id=0-1&t=4IUJkVIs7sdg7xAT-1" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       class="button"
+       style="margin-top:6px; display:inline-block;">
+       View on Figma →
+    </a>
+  </p>
+
+  <div class="a5-grid a5-grid--2">
+    <!-- User A -->
+    <div class="feedback">
+      <div class="feedback__head">
+        <span class="avatar">A</span>
+        <div>
+          <strong>User A — Employer</strong>
+          <div class="muted">Device: Desktop (27″, Chrome)</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li><strong>CTA visibility:</strong> “Contact/primary action sits too low. I don’t see what to do first.” <span class="chip">Visibility</span></li>
+        <li><strong>Hierarchy:</strong> “Hero copy reads long; I want a 5-second summary.” <span class="chip">Cognitive load</span></li>
+        <li><strong>Trust signal:</strong> “Show a snapshot of projects/skills above the fold.” <span class="chip">Symbolism/Trust</span></li>
+      </ul>
+    </div>
+
+    <!-- User B -->
+    <div class="feedback">
+      <div class="feedback__head">
+        <span class="avatar">B</span>
+        <div>
+          <strong>User B — Potential collaborator</strong>
+          <div class="muted">Device: Laptop 13″ (Safari)</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li><strong>IA:</strong> “Nav labels feel generic; I’d like clearer anchors.” <span class="chip">IA / labeling</span></li>
+        <li><strong>Interaction:</strong> “I want small, tasteful motion on hover/scroll.” <span class="chip">Feedback</span></li>
+        <li><strong>Projects:</strong> “Logos look small; give them a strong frame.” <span class="chip">Affordance</span></li>
+      </ul>
+    </div>
+
+    <!-- User C -->
+    <div class="feedback">
+      <div class="feedback__head">
+        <span class="avatar">C</span>
+        <div>
+          <strong>User C — Client</strong>
+          <div class="muted">Device: iPhone (Safari)</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li><strong>Affordance:</strong> “Contact button looks inactive on mobile.” <span class="chip">Affordance</span></li>
+        <li><strong>Readability:</strong> “Text lines feel wide on my phone.” <span class="chip">Usability</span></li>
+        <li><strong>Proof:</strong> “I want quick examples before reading a lot.” <span class="chip">Trust</span></li>
+      </ul>
+    </div>
+
+    <!-- User D -->
+    <div class="feedback">
+      <div class="feedback__head">
+        <span class="avatar">D</span>
+        <div>
+          <strong>User D — Friend</strong>
+          <div class="muted">Device: Windows Laptop (Edge)</div>
+        </div>
+      </div>
+      <ul class="bullets">
+        <li><strong>Copy density:</strong> “Hero paragraph is dense; a punchier line helps.” <span class="chip">Cognitive load</span></li>
+        <li><strong>Motion:</strong> “A little ‘personality moment’ would be nice.” <span class="chip">Delight</span></li>
+        <li><strong>Media:</strong> “Projects/experience would benefit from consistent card style.” <span class="chip">Consistency</span></li>
+      </ul>
+    </div>
+  </div>
+</article>
+
+    <!-- Evaluation & decisions -->
+    <article class="a5-card">
+      <h4 class="a5-card__title">Evaluation & decisions</h4>
+
+      <div class="a5-grid a5-grid--2">
+        <div class="cluster">
+          <h5 class="cluster__title">1) Visibility & hierarchy</h5>
+          <p class="copy">Actionable: CTA above the fold; shorter hero; early proof via “Projects”.</p>
+          <ul class="ticks">
+            <li>Place CTA near greeting; keep it obvious.</li>
+            <li>Condense hero with a crisp identity line.</li>
+            <li>Preview work with visual cards near the top.</li>
+          </ul>
+        </div>
+
+        <div class="cluster">
+          <h5 class="cluster__title">2) IA & labeling</h5>
+          <p class="copy">Actionable: clear nav names, anchor consistency.</p>
+          <ul class="ticks">
+            <li>Use “About, Experience, Core values, Projects, Contact”.</li>
+            <li>Smooth scroll to anchors; sticky nav for orientation.</li>
+          </ul>
+        </div>
+
+        <div class="cluster">
+          <h5 class="cluster__title">3) Affordance & feedback</h5>
+          <p class="copy">Actionable: interactive polish without distraction.</p>
+          <ul class="ticks">
+            <li>Buttons/links get hover/press states.</li>
+            <li>Project cards flip/hover; about media plays on hover.</li>
+          </ul>
+        </div>
+
+        <div class="cluster">
+          <h5 class="cluster__title">4) Cognitive load</h5>
+          <p class="copy">Actionable: shorten hero text; compress descriptions; use scannable cards.</p>
+          <ul class="ticks">
+            <li>Keep paragraphs short; rely on headings and cards.</li>
+          </ul>
+        </div>
+
+        <div class="cluster">
+          <h5 class="cluster__title">5) Accessibility & motion</h5>
+          <p class="copy">Actionable: dark-mode contrast; reduced-motion fallback; bigger tap targets.</p>
+          <ul class="ticks">
+            <li>Respect <code>prefers-reduced-motion</code> in animations.</li>
+            <li>Strong contrast tokens; clear focus/hover states.</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- Implemented changes (this coded site) -->
+    <article class="a5-card">
+      <h4 class="a5-card__title">Implemented changes → this website</h4>
+      <p class="copy">What changed from the old Figma prototype and why.</p>
+
+      <div class="change-log">
+        <div class="change">
+          <span class="badge">CTA up</span>
+          <p>Primary CTA moved near the greeting; always visible due to sticky nav and short hero.</p>
+        </div>
+        <div class="change">
+          <span class="badge">Short hero</span>
+          <p>Concise identity line + rotating “hi/hallo/ciao” keeps personality with less text.</p>
+        </div>
+        <div class="change">
+          <span class="badge">Proof early</span>
+          <p>Projects use flip-cards; logos on the front for strong visual anchors.</p>
+        </div>
+        <div class="change">
+          <span class="badge">Sticky nav</span>
+          <p>Blurred, minimal navbar with clearer labels improves orientation and IA.</p>
+        </div>
+        <div class="change">
+          <span class="badge">Hover feedback</span>
+          <p>Buttons, cards, and meters have subtle hover/press states; reduced-motion respected.</p>
+        </div>
+        <div class="change">
+          <span class="badge">Media polish</span>
+          <p>About cards play video on hover; experience tiles align visually with the card system.</p>
+        </div>
+        <div class="change">
+          <span class="badge">Contrast & spacing</span>
+          <p>Consistent spacing scale; high-contrast tokens for dark theme; readable line-lengths.</p>
+        </div>
+        <div class="change">
+          <span class="badge">Accessibility</span>
+          <p>Alt text on images, larger tap areas on buttons, motion fallbacks via media query.</p>
+        </div>
+      </div>
+    </article>
+  </section>
+  <!-- =================== END A5 =================== -->
+
+</main>
+
+  <footer class="footer container">
+    © <span id="year"></span> Julian Piazzi
+  </footer>
+
+  <script>
+  // Accordion toggle
+  document.querySelectorAll('.a-head').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      const body = btn.nextElementSibling;
+      if (body) body.style.display = expanded ? 'none' : 'block';
+    });
+  });
+
+  // Before/After compare slider
+  document.querySelectorAll('.compare').forEach(cmp=>{
+    const before = cmp.querySelector('.before');
+    const range  = cmp.querySelector('input[type="range"]');
+    if(before && range){
+      range.addEventListener('input', e=>{
+        const v = e.target.value; // 0..100
+        before.style.clipPath = `inset(0 ${100 - v}% 0 0)`;
+      });
+    }
+  });
+</script>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

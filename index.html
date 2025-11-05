@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Julian Piazzi — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Julian Piazzi" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Sticky, blurred, minimal navbar -->
+<header id="site-nav">
+  <div class="wrap">
+    <a class="brand" href="#home">JP</a>
+
+    <nav class="menu" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#core-values">Core values</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+  <!-- Decorative grid background -->
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <main>
+<!-- Home -->
+<section id="home" class="section section--home container">
+  <div class="hero-split">
+    <!-- LEFT: your existing greeting (unchanged) -->
+    <div class="hero">
+      <h1 class="hero__title">
+        <span class="greet">
+          <span class="words">
+            <span>hi</span>
+            <span>hallo</span>
+            <span>ciao</span>
+          </span>
+        </span>
+        <span class="linebreak">i’m</span>
+        <span class="linebreak highlight">julian</span>
+      </h1>
+
+      <p class="lead">
+        I’m a Business Informatics student,<br>passionate about clean design, informatics, finance and sports.
+        <br>Based in Bolzano and Fürth.
+      </p>
+
+      <a class="button" href="#contact">→ say hi</a>
+    </div>
+
+    <!-- RIGHT: portrait card -->
+    <aside class="portrait-card">
+      <div class="portrait-card__inner">
+        <!-- Use a JPG/PNG here. Browsers don’t display .heic -->
+        <img src="./portrait.jpg" alt="Julian Piazzi portrait" loading="eager" />
+      </div>
+    </aside>
+  </div>
+</section>
+
+    <!-- About -->
+<section id="about" class="section container">
+  <h2 class="section__title">About me</h2>
+
+  <div class="about-grid">
+    <!-- Card 1 -->
+    <article class="about-card">
+<div class="about-media">
+  <img src="gym2.jpg" alt="" class="preview">
+  <video
+    src="gymvid.mov"
+    muted
+    playsinline
+    loop
+    autoplay
+    preload="metadata"
+  ></video>
+</div>
+      <h3 class="about-title">Weight Lifting</h3>
+      <p class="about-desc">I started weight lifting after I stopped competing in sports at 19. Since then, my drive and determination have grown massively.  
+The gym taught me consistency, not just in training, but in life, as the key to real results.  
+It improved my health, posture, and strength. When I train, my mind resets. It’s a daily ritual that grounds and recharges me.</p>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="about-card">
+      <div class="about-media">
+        <img src="dh.jpg" alt="Hobby 2" />
+        <video
+    src="dhvid.mov"
+    muted
+    playsinline
+    loop
+    autoplay
+    preload="metadata"
+  ></video>
+      </div>
+      <h3 class="about-title">Adrenaline Sports</h3>
+      <p class="about-desc">On weekends, I like to escape the city and live the real human experience.  
+I especially enjoy downhill rides with friends, pushing limits and feeling alive outdoors.  
+I’m also drawn to other adrenaline sports like cliff diving, hiking mountains, and riding motorbikes. They remind me of freedom, challenge, and presence in every moment.</p>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="about-card">
+      <div class="about-media">
+        <img src="travel.jpg" alt="Hobby 3" />
+               <video
+    src="travelvid.MOV"
+    muted
+    playsinline
+    loop
+    autoplay
+    preload="metadata"
+  ></video>
+      </div>
+      <h3 class="about-title">Travelling</h3>
+      <p class="about-desc">In my free time, I love exploring new places and experiencing different cultures.  
+I’ve traveled to the United States visiting California, Nevada, and Minnesota, as well as the Canary Islands, the UK, Ireland, Spain, and many cities across Germany and Italy.  
+Traveling opens my mind, fuels my curiosity, and reminds me how much there is to learn from the world.</p>
+    </article>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience" class="section container">
+  <h2 class="section__title">Experience & Education</h2>
+
+  <div class="timeline">
+    <!-- Card 1 -->
+<article class="item exp">
+  <span class="exp-time">2023 — present</span>
+  <div class="exp-media">
+    <img src="unibz.jpeg" alt="Free University of Bozen-Bolzano" />
+  </div>
+  <div class="exp-body">
+    <h3 class="exp-title">Free University of Bozen-Bolzano</h3>
+    <p class="exp-desc">I’m pursuing a Bachelor’s degree in Computer Engineering and Digital Business Management at the Free University of Bozen-Bolzano. The program blends technology and business, giving me both IT skills and strategic thinking. It taught me how to connect innovation, data, and management to create efficient, future-oriented digital solutions.
+Alongside my studies, I work as a receptionist at The Lodge Hotel Eppan, where I manage daily operations and customer service, strengthening my communication, organization, and problem-solving skills.</p>
+  </div>
+</article>
+
+    <!-- Card 2 -->
+<article class="item exp">
+  <span class="exp-time">Jan 22 — Dec 22</span>
+  <div class="exp-media">
+    <img src="acs.jpeg" alt="ACS" />
+  </div>
+  <div class="exp-body">
+    <h3 class="exp-title">ACS Data Systems</h3>
+    <p class="exp-desc">After my experience at Röchling, I wanted to challenge myself in a smaller, German speaking company that offered more exposure and faster growth. At ACS Data Systems in Bolzano, I worked as a Sales Assistant, managing customer requests, IT solutions, and license renewals. This role allowed me to take initiative, work closely with clients, and develop both my technical and communication skills in a dynamic, fast-paced environment.</p>
+  </div>
+</article>
+
+    <!-- Card 3 -->
+<article class="item exp">
+  <span class="exp-time">Jun 20 — Nov 21</span>
+  <div class="exp-media">
+    <img src="roechling.jpeg" alt="Röchling" />
+  </div>
+  <div class="exp-body">
+    <h3 class="exp-title">Röchling Automotive</h3>
+    <p class="exp-desc">Right after earning my diploma, I began an internship at Röchling Automotive in Laives, where I gained hands-on experience in industrial manufacturing and quality control. After just three months, I was hired to continue working there. I worked with technical 2D drawings, performed precision measurements using a 3D laser scanner, and monitored the production line to ensure quality standards. This experience gave me a strong foundation in technical accuracy, process discipline, and teamwork within a large-scale industrial environment.</p>
+  </div>
+</article>
+
+    <!-- Card 4 -->
+<article class="item exp">
+  <span class="exp-time">2015 — 2020</span>
+  <div class="exp-media">
+    <img src="galilei.jpeg" alt="Liceo G. Galilei" />
+  </div>
+  <div class="exp-body">
+    <h3 class="exp-title">Liceo G. Galilei</h3>
+    <p class="exp-desc">I earned my diploma in Electronics at Liceo G. Galilei in Bolzano, where I built a strong foundation in electronics and electrical engineering. The program taught me how to design, build, and test electronic and electromechanical systems. It also gave me hands-on experience in developing, analyzing, and troubleshooting real-world electronic projects.</p>
+  </div>
+</article>
+  </div>
+</section>
+
+    <!-- Core Values -->
+<section id="core-values" class="section container">
+  <h2 class="section__title">Core values</h2>
+
+  <div class="kv-grid">
+    <!-- LEFT: Language knowledge -->
+    <article class="kv-card">
+      <h3 class="kv-subtitle">Language knowledge</h3>
+
+      <!-- Italian -->
+      <div class="kv-row">
+        <span class="kv-label">Italian</span>
+        <span class="kv-level">Native</span>
+      </div>
+      <div class="meter" aria-label="Italian level">
+        <div class="meter-fill meter--green" style="width:100%"></div>
+      </div>
+
+      <!-- German -->
+      <div class="kv-row">
+        <span class="kv-label">German</span>
+        <span class="kv-level">Native</span>
+      </div>
+      <div class="meter" aria-label="German level">
+        <div class="meter-fill meter--green" style="width:100%"></div>
+      </div>
+
+      <!-- English -->
+      <div class="kv-row">
+        <span class="kv-label">English</span>
+        <span class="kv-level"><strong>B1</strong> (≈65%)</span>
+      </div>
+      <div class="meter" aria-label="English level">
+        <div class="meter-fill meter--yellow" style="width:65%"></div>
+      </div>
+    </article>
+
+    <!-- RIGHT: Working skills -->
+    <article class="kv-card">
+      <h3 class="kv-subtitle">Working skills</h3>
+
+      <ul class="kv-chips">
+        <li>HTML · CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>SQL</li>
+        <li>Python</li>
+        <li>SAP</li>
+      </ul>
+
+      <!-- (Optional) progress examples — keep or remove -->
+      <div class="kv-row mt-10">
+        <span class="kv-label">Problem Solving</span>
+        <span class="kv-level">Strong</span>
+      </div>
+      <div class="meter" aria-label="Frontend fundamentals">
+        <div class="meter-fill meter--green" style="width:85%"></div>
+      </div>
+
+      <div class="kv-row">
+        <span class="kv-label">Management & ERP Systems</span>
+        <span class="kv-level">Proficient</span>
+      </div>
+      <div class="meter" aria-label="Data & SQL">
+        <div class="meter-fill meter--yellow" style="width:70%"></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section container">
+  <h2 class="section__title">Projects</h2>
+
+  <div class="cards">
+    <!-- Card 1 -->
+    <article class="flip-card">
+      <div class="flip-card__inner">
+        <!-- FRONT -->
+        <div class="flip-card__face flip-card__front">
+          <div class="proj-logo">
+            <img src="KBlogo.jpg" alt="Project 1 logo">
+          </div>
+          <h3 class="proj-name">KitchenBuddy</h3>
+        </div>
+        <!-- BACK -->
+        <div class="flip-card__face flip-card__back">
+          <h3 class="proj-name">KitchenBuddy App</h3>
+          <p class="proj-desc">
+            In-depth description of what it does, your role, stack, and why it’s interesting.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="flip-card">
+      <div class="flip-card__inner">
+        <div class="flip-card__face flip-card__front">
+          <div class="proj-logo">
+            <img src="FXPrologo.jpg" alt="Project 2 logo">
+          </div>
+          <h3 class="proj-name">FXPro</h3>
+        </div>
+        <div class="flip-card__face flip-card__back">
+          <h3 class="proj-name">FXPro Telegram Channel</h3>
+          <p class="proj-desc">
+            Deeper write-up for project 2. Keep it to 2–4 lines for balance.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="flip-card">
+      <div class="flip-card__inner">
+        <div class="flip-card__face flip-card__front">
+          <div class="proj-logo">
+            <img src="BFlogo.jpg" alt="Project 3 logo">
+          </div>
+          <h3 class="proj-name">FPV Drone Build</h3>
+        </div>
+        <div class="flip-card__face flip-card__back">
+          <h3 class="proj-name">FPV Drone BetaFlight</h3>
+          <p class="proj-desc">
+            Deeper write-up for project 3. You can add links later if you want.
+          </p>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+    <!-- Assignments -->
+<section id="assignments" class="section container">
+  <h2 class="section__title">Assignments</h2>
+  <p class="copy">
+    A curated log of my university assignments and lab work. I’ll add write-ups,
+    screenshots, and quick notes for each course as I go.
+  </p>
+
+  <a class="button button--wide" href="assignments.html">View Assignments →</a>
+</section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <h2 class="section__title">Contact</h2>
+      <p class="copy">
+        Want to work together or just say hi? I typically reply within 24–48 hours.
+      </p>
+      <a class="button" href="mailto:julian.piazzi2002@gmail.com">email me</a>
+      <p class="backtop"><a href="#home">Back to top</a></p>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    © <span id="year"></span> Julian Piazzi
+  </footer>
+
+  <!-- tiny helper to set the year (optional) -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+<script>
+  document.querySelectorAll('.about-media video').forEach(video => {
+    video.pause(); // ensure it starts paused
+
+    video.parentElement.addEventListener('mouseenter', () => {
+      video.currentTime = 0;
+      video.play();
+    });
+
+    video.parentElement.addEventListener('mouseleave', () => {
+      video.pause();
+    });
+  });
+</script>
+
+</body>
+</html>
